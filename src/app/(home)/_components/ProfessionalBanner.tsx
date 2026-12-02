@@ -1,5 +1,5 @@
 import React from "react";
-import { LuBuilding2, LuClipboardCheck, LuSchool, LuBox, LuRepeat, LuTrophy } from "react-icons/lu";
+import { LuBuilding2, LuClipboardCheck, LuSchool, LuBox, LuRepeat, LuShieldCheck } from "react-icons/lu";
 import { FaHelmetSafety } from "react-icons/fa6";
 import { SlBadge } from "react-icons/sl";
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -24,6 +24,11 @@ const services: ServiceCardProps[] = [
     description: "건축물 용도변경 인허가 및 설계 대행 전문 서비스",
   },
   {
+    icon: LuShieldCheck,
+    title: "불법건축물 양성화",
+    description: "대구 불법건축물 양성화 가능 여부 검토 및 인허가 상담",
+  },
+  {
     icon: FaHelmetSafety,
     title: "건축감리",
     description: "현장 감리 및 공사 감리, 건축물 정기점검 전문 서비스",
@@ -37,11 +42,6 @@ const services: ServiceCardProps[] = [
     icon: LuBox,
     title: "BIM 설계",
     description: "3D 기반 건물 정보 모델링(BIM)을 활용한 정밀 설계 서비스",
-  },
-  {
-    icon: LuTrophy,
-    title: "삼성 라이온즈 파크 감리",
-    description: "대구 삼성 라이온즈 파크 공사 현장 감리 수행",
   },
   {
     icon: SlBadge,

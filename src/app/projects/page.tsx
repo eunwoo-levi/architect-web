@@ -8,7 +8,7 @@ import FadeIn from "@/components/motion/FadeIn";
 import ProjectsGallery from "./_components/ProjectsGallery";
 
 const description =
-  "대구 진성 건축사 사무소의 프로젝트 포트폴리오. 교육 시설, 의료 시설, 상업 시설, 공공 시설 등 대구 지역 다수의 건축 설계 프로젝트를 확인하세요.";
+  "대구 진성 건축사 사무소의 프로젝트 포트폴리오. 학교공간혁신, 교육 시설, 의료 시설, 상업 시설, 공공 시설 등 대구 지역 다수의 건축설계·감리 프로젝트를 확인하세요.";
 
 export const metadata: Metadata = {
   title: "포트폴리오",
