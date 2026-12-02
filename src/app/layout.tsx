@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "ArchitectFirm"],
+  "@type": "LocalBusiness",
   name: siteConfig.name,
   alternateName: ["대구 진성 건축사 사무소", "대구 진성", "진성 건축사"],
   description:

@@ -94,7 +94,7 @@ export default async function ProjectDetailPage({ params }: Params) {
     about: project.category,
     description: project.description,
     creator: {
-      "@type": "ArchitectFirm",
+      "@type": "Organization",
       name: siteConfig.name,
       url: siteConfig.url,
     },
